@@ -24,39 +24,37 @@
 
 ---
 
-> **Manage your network in plain language. No networking background required—plug in an Ethernet cable and go; tell the AI what you need.**
->
-> **A router is a road; a gateway is an intersection with access control and a ledger.** CairnOS has the form factor of a router and the capabilities of an enterprise AI gateway—it does not merely forward packets; it governs **which device takes which channel, who is allowed where, whether traffic ever leaks, and exactly how much AI spend occurs**.
+> **The biggest fear of tinkering with a router is bringing down your entire office or home network.** Traditional router systems suffer from fragile cores and conflicting plugins—one bad install can crash the whole network. **CairnOS solves this from the architecture up:**
+
+## Three Core Pillars
+
+### 1. Microkernel Architecture: Rock-Solid Stability—Tinker Without Breaking the Network
+Built on the mature OpenWrt ecosystem, the **CairnOS Microkernel** cleanly isolates the core networking base from upper-layer extensions. With a lean, conflict-free core, configuration snapshots, and one-click undo recovery, your router stays rock-solid and online 24/7 no matter how much you customize it.
+
+### 2. Open Interfaces & Native AI Guidance: Let AI Truly Operate Your Router
+On top of the microkernel, CairnOS exposes clean standard interfaces and **MCP capabilities** so AI can directly invoke router controls. Even the WebUI is built with **AI guidance and structured recognition**—describe what you want in plain language to safely diagnose and configure your network, with full white-box visibility, step-by-step verification, and one-click rollback.
+
+### 3. One-Click AI Custom Plugins: Need a Feature? Have AI Build It
+Love customizing or need a specialized workflow? No need to wait for official updates or gamble on conflicting third-party packages. Built on CairnOS's open plugin specification, **have AI generate your own custom plugin in one click**—running isolated without touching the core OS, hot-updatable without reflashing firmware, and cleanly removable with zero leftovers.
+
+## Core Gateway Capabilities
+
+- **100-Point Health Dashboard & Decoupled Core Plugins**: Plug in and get instant clarity. Both the App Store and Cairn AI Assistant ship as decoupled default plugins—enabled at factory with firmware-free hot updates, and freely toggleable on demand. Menus adapt automatically to real hardware (wired-only routers hide Wi-Fi sections).
+- **Anti-Drift & Zero-Leak Perimeter**: Supports multi-link node import and transparent standard multi-protocol takeover, delivering **1-to-1 exit IP anchoring with sub-second circuit breaking on unexpected drift** (prefer clean cutoff over silent drift), **5-minute active witness checks with exportable zero-leak witness reports**, **bidirectional `MAC↔IP` anti-drift locks**, new-device admission approval, and multi-subnet isolation.
+- **Precision AI Spend Accounting & Anti-Burn Radar**: Tamper-free byte-level passthrough, real-time multi-provider list-price accounting, peak/off-peak & Batch billing accuracy, in-flight reservation, and four spend anomaly radars (spike alerts, retry-loop deduplication, long-thinking monitoring, and Cache-miss Top 10).
+- **Cloud Routing Intelligence & White-Box Receipts**: Continuously synced optimal routing intelligence; every AI write operation returns a structured change receipt with one-click spotlight verification ("Jump to Setting") and instant undo via snapshot restore.
 
 ## The Story Behind `Cairn`
 
 - **Waymarker at the Fork**: A *cairn* is a stack of stones hikers build at mountain forks to guide travelers safely onto the right trail—silent, steady, and dependable.
 - **Built Around AI**: **`AI`** sits naturally at the heart of the word **`C·AI·R·N`**—**C**onnected **AI** **R**outing **N**etwork.
 
-## Three-Layer Architecture & Core Capabilities
-
-### Layer 1 · Zero-Friction Out of the Box
-- Leave overwhelming enterprise router screens behind—plug in an Ethernet cable and start immediately.
-- The "100-Point AI Guardian" home dashboard shows network health at a glance, with built-in disconnect prevention and zero-leak protection.
-- No need to learn low-level networking syntax: simply tell the AI Assistant in plain language what you want to diagnose or configure.
-- Menus adapt automatically to real hardware capabilities—wired-only routers automatically hide wireless Wi-Fi sections.
-
-### Layer 2 · Cloud Smart Routing Intelligence
-- Evolves continuously like live traffic navigation and security signature feeds—detecting link congestion and resolution anomalies in real time.
-- Silently syncs optimal routing intelligence from the cloud so your network gets steadier over time without manual tuning.
-
-### Layer 3 · Clean Microkernel Extensions + Enterprise Gateway Control
-- **Decoupled Default Core Plugins**: Both the App Store and Cairn AI Assistant ship as decoupled default plugins—enabled out of the box with firmware-free hot updates, and freely toggleable on demand to keep the microkernel core lean. All additional extensions install on demand from [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) with mandatory SHA-256 verification and zero-leftover uninstall.
-- **Anti-Drift & Zero-Leak Perimeter**: Supports multi-link node import and transparent standard multi-protocol takeover (zero client setup), delivering **1-to-1 dedicated channel pinning with sub-second circuit breaking on unexpected drift** (prefer clean cutoff over silent drift), **5-minute active witness checks with exportable zero-leak witness reports**, **bidirectional `MAC↔IP` anti-drift locks**, new-device admission approval, and multi-subnet isolation for reliable cross-region cloud work.
-- **Precision AI Spend Accounting & Anti-Burn Radar**: Tamper-free byte-level passthrough, real-time multi-provider list-price accounting, peak/off-peak & Batch billing accuracy, in-flight reservation, and four spend anomaly radars (spike alerts, retry-loop deduplication, long-thinking monitoring, and Cache-miss Top 10).
-- **White-Box Management & MCP Operations**: 1:1 visual WebUI mapping for every AI-accessible setting (zero black-box state). Every AI write operation returns a structured change receipt with one-click spotlight verification ("Jump to Setting") and instant undo via snapshot restore.
-
 ## Ecosystem Repositories
 
 | Repository | Role | Description |
 | --- | --- | --- |
 | [`getcairnos/router`](https://github.com/getcairnos/router/blob/main/README.en.md) | **OS & Firmware** | This repository: CairnOS AI Router firmware releases, documentation, FAQ, and issue tracker |
-| [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) | **Official App Registry** | Official pure-white plugin registry (`registry.json`) and on-demand extensions for CairnOS |
+| [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) | **Official App Registry** | Official pure-white plugin registry (`registry.json`), open plugin schema, and on-demand extensions |
 | [`getcairnos/desktop`](https://github.com/getcairnos/desktop) | **Desktop Companion** | Desktop companion tool for LAN router discovery and quick status management |
 | [`getcairnos/extension`](https://github.com/getcairnos/extension) | **Browser Extension** | Lightweight browser companion for instant router status overview and admin shortcuts |
 
