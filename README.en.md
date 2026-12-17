@@ -10,7 +10,7 @@
   <img alt="CairnOS" src="./assets/cairn-logo-horizontal-light.svg" height="52">
 </picture>
 
-# Cairn AI Router (CairnOS) — Let AI run your network, without the crashes or the bill shock
+# Cairn AI Router (CairnOS) — Stop burning money on AI, and stay online when the network wobbles
 
 [![Releases](https://img.shields.io/github/v/release/getcairnos/router?label=Release&color=2563eb)](https://github.com/getcairnos/router/releases)
 [![Issues](https://img.shields.io/github/issues/getcairnos/router?label=Issues&color=0ea5e9)](https://github.com/getcairnos/router/issues)
@@ -22,25 +22,35 @@
 
 ---
 
-> In one line: a router brave enough to let AI take the wheel, stable enough to survive anything you throw at it, and smart enough to keep your AI spend in check. Tell it what you need in plain language. If something goes wrong, take it back.
+> In one line: every AI request at home or in the office goes through Cairn first. The same question is never billed twice, long chats use prompt caching automatically, spending stops at the limit you set, and a network blip or a crashed plugin won't cost you a second charge or knock you offline.
 
 **The routing system that shows AI the way.** Self-evident routing. A router's job is to pick the right path and keep the network steady — no noise, no drama. That idea is how we build the system, and where the name comes from.
 
 ---
 
-## Three moments you know too well
+## The moments that hurt most
 
-- Install one plugin and the whole house loses internet — the meeting drops, the kids' class freezes;
-- You want to change one network setting, but you're afraid one mistake will lock you out of the admin page;
-- Your AI tools get more useful every month, until the bill arrives — and you can't tell where the money went.
+- The network blips, the answer stops halfway, your tool retries, and you pay twice for the same question;
+- Every turn of a long chat resends the whole history, and your credits drain fast;
+- A script or plugin loops overnight and burns a month of quota before anyone notices;
+- The bill arrives and nobody can tell which device, tool or model spent it;
+- One plugin takes the whole network down, or one wrong setting locks you out.
 
-A traditional router bets on every plugin behaving. One bad actor takes down everything.
-Cairn changes the bet: errors can't reach the core, AI does the work for you, and your spending stays in view.
+An ordinary router just forwards traffic; it never asks whether a request is worth paying for. Cairn sits between you and AI: it stops the wasted spend first, then keeps the line up.
 
 ## Three reasons to remember it
 
-### Steady · Tinker all you want, it won't crash
-The core network base is fully isolated from everything on top. A bad plugin can't take down the whole network; configuration snapshots and undo let you roll back any change. Network changes come with a 60-second confirmation window and restore themselves if you don't confirm; an upgrade that fails its post-install self-check rolls back to the previous version. Steady, 7×24.
+### Thrifty · Spend less, waste nothing, with a gate before you spend
+- **No wasted spend**: send the same request again while it is still running and it joins the first one, billed once; an identical request within 10 seconds of a finished answer is replayed at no cost; if the client drops, the call keeps running for 20 seconds so a reconnect picks up the result without paying again.
+- **Spend less**: for models that support prompt caching, Cairn adds cache breakpoints automatically, so the repeated part of a long chat is billed at about a tenth of the input price under the provider's rules; a session stays on one model so the cache isn't thrown away; you can also cap reasoning tokens per scenario.
+- **A gate before you spend**: set daily and monthly limits globally or per device, scenario, account or provider; each request is estimated before it goes out and blocked if it would go over; spend spikes over 5 minutes or an hour and retry storms raise an alert or, if you choose, trip a breaker; requests never slip onto a pricier model or from a free account to a paid reseller; and an account that is out of credit isn't retried in vain.
+- **See where it goes**: every call is booked to a device, sub-key and model, and a five-signal spend radar points to the leaks: spend spikes, duplicate requests, reasoning-ratio drift, large prompts missing the cache, and caches that are written but never read.
+
+*Evidence: native OpenAI and Anthropic dual-protocol local endpoints, unified cloud and local models (Ollama, vLLM and more), one-click setup for Claude Code and Cursor plus any OpenAI-compatible client, with 6-digit sub-key pairing; single-flight dedupe, 10-second zero-cost replay, 20-second reconnect grace; automatic Prompt cache breakpoints and sticky session routing; daily and monthly hard budgets, spend breakers and a price guard; peak/off-peak and Batch accounting.*
+
+### Steady · Network blips, plugin crashes, bad settings: none of them stop you
+- **AI streams don't drop**: long answers send a heartbeat every 15 seconds so clients don't time out and retry; dual-WAN failover switches to the backup line after 3 failed checks; BBR, fq_codel and CAKE cut latency out of the box.
+- **The system survives tinkering**: every plugin runs in its own sandbox and is cut off automatically if it keeps crashing; configuration snapshots and undo let you roll back any change; network changes come with a 60-second confirmation window and roll back if unconfirmed; an upgrade that fails its self-check rolls back; repeated failed boots drop into safe mode.
 
 *Evidence: a lean core with per-plugin sandboxes on OpenWrt, automatic circuit-breaking for crashing plugins, an independent rollback watchdog, signed upgrades with post-install self-check, automatic safe mode after repeated failed boots, dual-WAN active/standby failover; hardware-aware menus (wired-only models automatically hide Wi-Fi sections).*
 
@@ -48,11 +58,6 @@ The core network base is fully isolated from everything on top. A bad plugin can
 Open standard interfaces and MCP, with a web UI built for AI structured recognition. You don't need to know network parameters — say what you need and AI investigates and configures. Every step is a transparent white box you can open and verify, and undo a change when you want.
 
 *Evidence: every AI write returns a structured change receipt, with spotlight jump-to-verify on the exact setting and snapshot restore — fully inspectable and reversible.*
-
-### Thrifty · Use AI without wincing at the bill
-Local models running on computers in your home or office (such as Ollama or vLLM) plug in alongside cloud models. Cache hits get optimized automatically so long conversations cost less. Real-time multi-dimensional accounting meets hard budget caps, with alerts or breakers on abnormal spend. Long reasoning doesn't get cut off, and a retry doesn't cost you twice.
-
-*Evidence: native OpenAI and Anthropic dual-protocol local endpoints, unified cloud and self-hosted models (Ollama, vLLM and more), one-click setup for Claude Code and Cursor plus any OpenAI-compatible client, with 6-digit sub-key pairing; 15-second SSE event-boundary heartbeat, single-flight dedupe, graceful reconnect with short-window zero-cost replay; automatic Prompt cache optimization and sticky session routing; peak/off-peak and Batch accounting, five-signal spend radar.*
 
 ## More than saving — build the feature you want
 
@@ -80,9 +85,10 @@ No waiting on the next release, no gamble on mystery plugins. On the open plugin
 
 ## Who it's for
 
-- Homes and offices tired of plugin conflicts and surprise outages;
-- People who want AI to really manage configuration, with every step visible and reversible;
-- Developers and small teams running many AI tools who care about token cost and budgets.
+- Developers on Claude Code, Cursor and similar tools who keep running out of credits;
+- Teams and families sharing AI accounts who want to see who spent what and set a cap for each;
+- Homes and offices tired of plugin conflicts and random outages;
+- Anyone who wants AI to run the configuration but still see and undo every step.
 
 ## Start in three steps
 
