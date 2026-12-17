@@ -1,6 +1,6 @@
 ---
 name: 功能建议与硬件适配
-about: 提交成蹊系统（CairnOS）新功能想法、体验优化或新硬件机型适配需求
+about: 提交成蹊 AI 路由器新功能想法、体验优化或新硬件机型适配需求
 title: "[Feature] "
 labels: enhancement
 assignees: ""

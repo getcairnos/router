@@ -1,6 +1,6 @@
-# Cudy TR3600 v1.0（BE3600 Wi-Fi 7）刷入成蹊（CairnOS）完整图文指南
+# Cudy TR3600 v1.0（BE3600 Wi-Fi 7）刷入成蹊 AI 路由器完整图文指南
 
-本指南面向首次接触刷机的普通用户，全程配以实机截图，带你从 **Cudy TR3600 v1.0** 原厂系统出发，安全、稳妥地完成 **成蹊 AI 路由器（CairnOS）** 的安装与初始化。
+本指南面向首次接触刷机的普通用户，全程配以实机截图，带你从 **Cudy TR3600 v1.0** 原厂系统出发，安全、稳妥地完成 **成蹊 AI 路由器** 的安装与初始化。
 
 ---
 
@@ -48,8 +48,8 @@
        sha256sum cudy_tr3600-v1-sysupgrade_260715.bin
        ```
 
-3. **准备成蹊（CairnOS）系统程序**
-   - 从官方发布页下载对应 `linux/arm64` 架构的成蹊（CairnOS）核心程序或一体 `sysupgrade` 固件：
+3. **准备成蹊系统程序**
+   - 从官方发布页下载对应 `linux/arm64` 架构的成蹊核心程序或一体 `sysupgrade` 固件：
      - [CairnOS Releases](https://github.com/getcairnos/router/releases)
 
 ---
@@ -97,13 +97,13 @@
 
 ![重启后进入纯净 OpenWrt 25.12 登录页面](./images/05-openwrt-intermediate-login.png)
 
-4. 你可以顺手在菜单中查看 **`System` → `Backup / Flash Firmware`** 页面。如果你持有成蹊（CairnOS）官方打包的整机一体 `sysupgrade` 固件，后续也可以直接通过这里的 **`Flash image...`** 一键整机刷入或升级。
+4. 你可以顺手在菜单中查看 **`System` → `Backup / Flash Firmware`** 页面。如果你持有成蹊官方打包的整机一体 `sysupgrade` 固件，后续也可以直接通过这里的 **`Flash image...`** 整机刷入或升级。
 
 ![OpenWrt 系统升级入口 Backup / Flash Firmware](./images/06-openwrt-flash-firmware.png)
 
 ---
 
-### 第 4 步：通过 SSH 安装成蹊（CairnOS）核心系统并初始化
+### 第 4 步：通过 SSH 安装成蹊核心系统并初始化
 
 在纯净 OpenWrt 25.12 底座上，使用终端（Windows PowerShell / Terminal、macOS 终端或任意 SSH 工具）连接路由器：
 
@@ -132,23 +132,24 @@ ssh root@192.168.1.1
 
 #### 4.2 配置统一默认双频 Wi-Fi
 
-成蹊无线路由器统一使用以下默认 Wi-Fi 参数，方便手机和电脑快速接入（进入后台后可随时修改）：
+成蹊无线机型统一使用以下默认 Wi-Fi 参数，方便手机和电脑快速接入，默认密码见下表：
 
-- **2.4G SSID**：`OpenWrt`
-- **5G SSID**：`OpenWrt-5G`
-- **默认密码**：`12345678`（`psk2` 加密）
+| 频段 | 默认无线名称（SSID） | 默认密码 | 加密方式 |
+| --- | --- | --- | --- |
+| 2.4 GHz | `OpenWrt` | `12345678` | WPA2-PSK (`psk2`) |
+| 5 GHz | `OpenWrt-5G` | `12345678` | WPA2-PSK (`psk2`) |
 
-可在 SSH 中通过 UCI 快捷确认或写入：
+默认密码是公开的，进入后台后请立即修改。也可在 SSH 中通过 UCI 确认或写入，把命令里的 `<你的 Wi-Fi 密码>` 换成你自己设的新密码：
 
 ```sh
 uci set wireless.default_radio0.ssid='OpenWrt'
 uci set wireless.default_radio0.encryption='psk2'
-uci set wireless.default_radio0.key='12345678'
+uci set wireless.default_radio0.key='<你的 Wi-Fi 密码>'
 uci set wireless.default_radio0.disabled='0'
 
 uci set wireless.default_radio1.ssid='OpenWrt-5G'
 uci set wireless.default_radio1.encryption='psk2'
-uci set wireless.default_radio1.key='12345678'
+uci set wireless.default_radio1.key='<你的 Wi-Fi 密码>'
 uci set wireless.default_radio1.disabled='0'
 
 uci set wireless.radio0.disabled='0'

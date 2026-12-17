@@ -1,6 +1,6 @@
 ---
 name: Bug 报告
-about: 反馈成蹊系统（CairnOS）固件、WebUI 或功能异常
+about: 反馈成蹊 AI 路由器固件、WebUI 或功能异常
 title: "[Bug] "
 labels: bug
 assignees: ""
