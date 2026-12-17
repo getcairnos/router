@@ -10,7 +10,7 @@
   <img alt="CairnOS" src="./assets/cairn-logo-horizontal-light.svg" height="52">
 </picture>
 
-# Cairn AI Router (CairnOS) — Spend less on AI, keep your network steady
+# Cairn AI Router — Spend less on AI, keep your network steady
 
 [![Releases](https://img.shields.io/github/v/release/getcairnos/router?label=Release&color=2563eb)](https://github.com/getcairnos/router/releases)
 [![Issues](https://img.shields.io/github/issues/getcairnos/router?label=Issues&color=0ea5e9)](https://github.com/getcairnos/router/issues)
@@ -62,6 +62,27 @@ Open standard interfaces and MCP, with an admin UI structured for AI recognition
 
 *Evidence: every AI write returns a structured change receipt, with spotlight jump-to-verify on the exact setting and snapshot restore — fully inspectable and reversible.*
 
+## Put AI to work across your team
+
+### Share team quotas from one pool
+
+When a team shares AI, some people run dry while others leave quota unused. Cairn splits quotas cleanly by member and device, so it's always clear who spent what and which models they can use.
+
+- Self-service 6-digit pairing hands each new member a dedicated credential (sub-key) — no sharing account passwords;
+- Each dedicated credential has its own spending cap and model allowlist;
+- Idle computers on your LAN can join as online compute nodes without opening firewall ports.
+
+*Evidence: dedicated sub-keys with 6-digit approval, per-key spending caps and model allowlists, desktop compute sharing, peak/off-peak and Batch accounting.*
+
+### Use AI on the road just like in the office
+
+HQ, branch offices, home, or on the road — enterprise site-to-site networking lets everyone reach the company network and AI services the same way. Traffic travels over the organization's own compliant links (licensed carrier leased lines or self-hosted encrypted gateways) over standard protocols, with no extra setup on client devices.
+
+- Connect the same way in the office LAN, from home, or while traveling;
+- Multi-subnet isolation and new-device admission approval keep guests and work devices in separate lanes.
+
+*Evidence: standard multi-protocol access, WireGuard / IPsec integration, multi-subnet isolation, and new-device admission approval.*
+
 ## More than saving — build the feature you want
 
 No waiting on the next official release, no gambling on unknown plugins. On the open plugin spec, **let AI build the feature you need**: it runs isolated from the main system, updates without reflashing the system, and uninstalls cleanly without leftovers. The App Market and Cairn AI Assistant come built in as small add-ons that you can also disable anytime to keep the core clean.
@@ -83,8 +104,9 @@ No waiting on the next official release, no gambling on unknown plugins. On the 
 
 ## Where the name comes from
 
-- **Cairn / CairnOS** is the stack of stones hikers leave at a fork in the trail to mark the way — the waymarker standing on the path. `C·AI·R·N` expands to **Connected AI Routing Network**, with AI sitting naturally in the middle of the word.
-- Its Chinese counterpart comes from the *Records of the Grand Historian*: "Peach and plum trees don't speak, yet a path forms beneath them." A path is what a router chooses — get the route right, hold the line steady, and people find their way.
+- **成蹊**: our Chinese brand name, from the *Records of the Grand Historian*: "Peach and plum trees don't speak, yet a path forms beneath them." A path is what a router chooses — get the route right, hold the line steady, and people find their way.
+- **Cairn**: the stack of stones hikers leave at a fork in the trail to mark the way — the waymarker standing on the path, and our English brand name. AI sits naturally in the middle of the word (`C·AI·R·N` = Connected AI Routing Network).
+- **CairnOS**: the technical codename for the system, firmware and open-source repositories (such as the `getcairnos` GitHub organization), not a separate product name.
 
 ## Who it's for
 
