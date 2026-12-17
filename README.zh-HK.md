@@ -1,6 +1,6 @@
 <div align="center">
 
-[简体中文](./README.md) | **繁體中文 (香港)** | [English](./README.en.md)
+🌐 [简体中文](./README.md) · **繁體中文 (香港)** · [English](./README.en.md)
 
 # CairnOS（成蹊）— AI 路由器系統與智能網絡閘道韌體
 
