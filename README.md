@@ -76,7 +76,7 @@
 2. 浏览器打开管理地址，设置管理员密码与联网。
 3. 首页看 100 分 AI 智能守护看板，或直接向成蹊 AI 助手说出你的需求。
 
-完整步骤见 **[快速上手指南 (QUICK_START.md)](docs/QUICK_START.md)**；遇到问题先看 **[常见问题 (FAQ.md)](docs/FAQ.md)**。
+完整步骤见 **[快速上手指南 (QUICK_START.md)](docs/QUICK_START.md)**；从原厂路由器刷机可参考 **[Cudy TR3600 v1.0 刷入成蹊完整图文指南](docs/guides/cudy-tr3600-flash/README.md)**；遇到问题先看 **[常见问题 (FAQ.md)](docs/FAQ.md)**。
 
 ## 固件下载、反馈与生态
 
