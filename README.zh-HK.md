@@ -95,6 +95,7 @@
 
 ## 韌體下載、回饋與生態
 
+- **首批支援機型**：LinkEase EasePi R1（ARM64，純有線）、Cudy TR3600（無線）
 - **韌體下載與更新日誌**：[`https://github.com/getcairnos/router/releases`](https://github.com/getcairnos/router/releases)
 - **官方應用市集與插件生態**：[`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.zh-HK.md)（索引：[`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json)）
 - **配套工具**：電腦助手、瀏覽器插件（規劃中）
