@@ -82,6 +82,7 @@ Full steps: **[Quick Start (docs/QUICK_START.md)](docs/QUICK_START.md)**. Stuck:
 - **Firmware Releases**: [`https://github.com/getcairnos/router/releases`](https://github.com/getcairnos/router/releases)
 - **Official App Registry**: [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) (`registry.json`: [`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json))
 - **Companions**: Desktop Companion [`getcairnos/desktop`](https://github.com/getcairnos/desktop) · Browser Extension [`getcairnos/extension`](https://github.com/getcairnos/extension)
+- **Community & trials**: join the Cairn Telegram community for release news, Q&A and new-device updates (link to be added)
 - **Feedback**: Copy the sanitized diagnostic snippet from the WebUI **Help & Support** page and submit via **[GitHub Issues](https://github.com/getcairnos/router/issues)**.
 
 ## Open Source Compliance & Attribution
