@@ -50,9 +50,9 @@ Open standard interfaces and MCP, with a web UI built for AI structured recognit
 *Evidence: every AI write returns a structured change receipt, with spotlight jump-to-verify on the exact setting and snapshot restore — fully inspectable and reversible.*
 
 ### Thrifty · Use AI without wincing at the bill
-Idle computers on your LAN become online compute nodes. Cache hits get optimized automatically so long conversations cost less. Real-time multi-dimensional accounting meets hard budget caps, with alerts or breakers on abnormal spend. Long reasoning doesn't get cut off, and a retry doesn't cost you twice.
+Local models running on computers in your home or office (such as Ollama or vLLM) plug in alongside cloud models. Cache hits get optimized automatically so long conversations cost less. Real-time multi-dimensional accounting meets hard budget caps, with alerts or breakers on abnormal spend. Long reasoning doesn't get cut off, and a retry doesn't cost you twice.
 
-*Evidence: native OpenAI and Anthropic dual-protocol local endpoints, unified cloud and self-hosted models (Ollama / LM Studio), Claude Code / Cursor / Windsurf / Cherry Studio support with 6-digit sub-key pairing; 15-second SSE event-boundary heartbeat, single-flight dedupe, graceful reconnect with short-window zero-cost replay; automatic Prompt cache optimization and sticky session routing; peak/off-peak and Batch accounting, five-signal spend radar.*
+*Evidence: native OpenAI and Anthropic dual-protocol local endpoints, unified cloud and self-hosted models (Ollama, vLLM and more), one-click setup for Claude Code and Cursor plus any OpenAI-compatible client, with 6-digit sub-key pairing; 15-second SSE event-boundary heartbeat, single-flight dedupe, graceful reconnect with short-window zero-cost replay; automatic Prompt cache optimization and sticky session routing; peak/off-peak and Batch accounting, five-signal spend radar.*
 
 ## More than saving — build the feature you want
 
