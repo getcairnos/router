@@ -83,7 +83,9 @@
 - **韌體下載與更新日誌**：[`https://github.com/getcairnos/router/releases`](https://github.com/getcairnos/router/releases)
 - **官方應用市集與插件生態**：[`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.zh-HK.md)（索引：[`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json)）
 - **配套工具**：電腦助手 [`getcairnos/desktop`](https://github.com/getcairnos/desktop) · 瀏覽器插件 [`getcairnos/extension`](https://github.com/getcairnos/extension)
-- **交流與試用**：加入成蹊 Telegram 社群，取得版本更新、使用解答及新機型適配消息（連結待補）
+- **Telegram 官方發佈頻道**：[@getcairnos](https://t.me/getcairnos)，第一時間取得版本發佈、更新日誌及新機型適配消息
+- **Telegram 官方交流群**：[@getcairnos_chat](https://t.me/getcairnos_chat)，使用解答及經驗交流
+- **Telegram 自助助手**：[@cairnos_bot](https://t.me/cairnos_bot)，查看示範、支援機型及申請試用
 - **問題回饋**：在路由器 WebUI 的 **幫助與支援** 頁面複製脫敏診斷摘要，前往 **[GitHub Issues](https://github.com/getcairnos/router/issues)** 提交。
 
 ## 開源合規與第三方聲明
