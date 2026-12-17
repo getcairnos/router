@@ -12,7 +12,7 @@
 
 # 成蹊網關（CairnOS）— 專為 AI 打造的智能路由系統與韌體
 
-**成蹊 —— 不言自通，多端獨立分流 · 為 AI 指路的路由網絡**
+**成蹊 —— 不言自通，多端獨立分流 · 為 AI 指路的路由系統**
 
 [![Releases](https://img.shields.io/github/v/release/getcairnos/router?label=Release&color=2563eb)](https://github.com/getcairnos/router/releases)
 [![Issues](https://img.shields.io/github/issues/getcairnos/router?label=Issues&color=0ea5e9)](https://github.com/getcairnos/router/issues)

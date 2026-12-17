@@ -12,7 +12,7 @@
 
 # CairnOS — The Smart Routing OS & Gateway Firmware Built for AI
 
-**The routing network that shows AI the way. A waymarker at every fork. Every AI flow takes its own path.**
+**The routing system that shows AI the way. A waymarker at every fork. Every AI flow takes its own path.**
 
 [![Releases](https://img.shields.io/github/v/release/getcairnos/router?label=Release&color=2563eb)](https://github.com/getcairnos/router/releases)
 [![Issues](https://img.shields.io/github/issues/getcairnos/router?label=Issues&color=0ea5e9)](https://github.com/getcairnos/router/issues)
