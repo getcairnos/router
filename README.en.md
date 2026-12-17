@@ -24,14 +24,14 @@
 
 > In one line: a router brave enough to let AI take the wheel, stable enough to survive anything you throw at it, and smart enough to keep your AI spend in check. Tell it what you need in plain language. If something goes wrong, take it back.
 
-**The routing system that shows AI the way.** Self-evident routing. Independent paths for every device. A router's job is to pick the right path and keep the network steady — no noise, no drama. That idea is how we build the system, and where the name comes from.
+**The routing system that shows AI the way.** Self-evident routing. A router's job is to pick the right path and keep the network steady — no noise, no drama. That idea is how we build the system, and where the name comes from.
 
 ---
 
 ## Three moments you know too well
 
 - Install one plugin and the whole house loses internet — the meeting drops, the kids' class freezes;
-- You just want one device on its own line, but the backend is a wall of parameters you'd rather not touch;
+- You want to change one network setting, but you're afraid one mistake will lock you out of the admin page;
 - Your AI tools get more useful every month, until the bill arrives — and you can't tell where the money went.
 
 A traditional router bets on every plugin behaving. One bad actor takes down everything.
@@ -40,9 +40,9 @@ Cairn changes the bet: errors can't reach the core, AI does the work for you, an
 ## Three reasons to remember it
 
 ### Steady · Tinker all you want, it won't crash
-The core network base is fully isolated from everything on top. A bad plugin can't take down the whole network; configuration snapshots and undo put things back in seconds. With 1:1 egress-IP anchoring and second-level drift circuit-breaking, it would rather drop the link than drift. Steady, 7×24.
+The core network base is fully isolated from everything on top. A bad plugin can't take down the whole network; configuration snapshots and undo let you roll back any change. Network changes come with a 60-second confirmation window and restore themselves if you don't confirm; an upgrade that fails its post-install self-check rolls back to the previous version. Steady, 7×24.
 
-*Evidence: microkernel architecture on OpenWrt, two-way `MAC ↔ IP` anti-drift lock, 5-minute active attestation patrol with zero-leak reports, new-device approval and multi-segment isolation; hardware-aware menus (wired-only models automatically hide Wi-Fi sections).*
+*Evidence: a lean core with per-plugin sandboxes on OpenWrt, automatic circuit-breaking for crashing plugins, an independent rollback watchdog, signed upgrades with post-install self-check, automatic safe mode after repeated failed boots, dual-WAN active/standby failover; hardware-aware menus (wired-only models automatically hide Wi-Fi sections).*
 
 ### Smart · Plain language is enough
 Open standard interfaces and MCP, with a web UI built for AI structured recognition. You don't need to know network parameters — say what you need and AI investigates and configures. Every step is a transparent white box you can open and verify, and undo a change when you want.
@@ -57,6 +57,21 @@ Idle computers on your LAN become online compute nodes. Cache hits get optimized
 ## More than saving — build the feature you want
 
 No waiting on the next release, no gamble on mystery plugins. On the open plugin spec, **let AI build the feature you need**: it runs isolated from the core, hot-updates without a firmware flash, and uninstalls cleanly. The App Market and Cairn AI Assistant ship as decoupled default plugins, on by default and easy to switch off.
+
+## 12 details that let you relax
+
+1. **Boot protection**: after 3 failed boots in a row it enters safe mode and pauses third-party plugins, so you can still reach the admin page.
+2. **A grace period for network changes**: every network change has a 60-second confirmation window and reverts on its own if you don't confirm, so a remote mistake won't lock you out.
+3. **Upgrades you can't break**: packages are signature-checked, the new version self-checks for 60 seconds, and an unhealthy one rolls back automatically.
+4. **Ask even when offline**: with the internet down, ask in plain language why dial-up failed, whether a port is linked, and whether temperature and storage look fine.
+5. **Flash headroom**: 15% of flash stays free before any write, so it never bricks from a full disk.
+6. **Get help without leaking**: copy a redacted diagnostic summary in one click; passwords, keys, public-IP suffixes and MAC addresses are stripped.
+7. **Three account roles**: admin, operator and read-only, with sign-in rate limiting, so family or colleagues get only what they need.
+8. **Lower latency out of the box**: BBR, fq_codel and CAKE turn on when the kernel supports them, and defaults stay otherwise.
+9. **Back to stock any time**: official links to the original firmware and an unbricking guide, so you're never locked in.
+10. **AI changes need your OK**: MCP is read-only by default; AI can change settings only after you turn that on.
+11. **Plugins mind their own business**: each plugin runs under its own identity with memory and CPU limits, and one that keeps crashing is cut off without taking down the router.
+12. **Three languages**: Simplified Chinese, Traditional Chinese (Hong Kong) and English interfaces.
 
 ## Where the name comes from
 
@@ -81,7 +96,7 @@ Full steps: **[Quick Start (docs/QUICK_START.md)](docs/QUICK_START.md)**. Stuck:
 
 - **Firmware Releases**: [`https://github.com/getcairnos/router/releases`](https://github.com/getcairnos/router/releases)
 - **Official App Registry**: [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) (`registry.json`: [`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json))
-- **Companions**: Desktop Companion [`getcairnos/desktop`](https://github.com/getcairnos/desktop) · Browser Extension [`getcairnos/extension`](https://github.com/getcairnos/extension)
+- **Companions**: Desktop Companion and Browser Extension (planned)
 - **Feedback**: Copy the sanitized diagnostic snippet from the WebUI **Help & Support** page and submit via **[GitHub Issues](https://github.com/getcairnos/router/issues)**.
 
 ## Open Source Compliance & Attribution
