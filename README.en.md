@@ -69,23 +69,21 @@ Open standard interfaces and MCP, with an admin UI structured for AI recognition
 When a team shares AI, some people run dry while others leave quota unused. Cairn splits quotas cleanly by member and device, so it's always clear who spent what and which models they can use.
 
 - Self-service 6-digit pairing hands each new member a dedicated credential (sub-key) — no sharing account passwords;
-- Each dedicated credential has its own spending cap and model allowlist;
-- Idle computers on your LAN can join as online compute nodes without opening firewall ports.
+- Each dedicated credential has its own spending cap and model allowlist.
 
-*Evidence: dedicated sub-keys with 6-digit approval, per-key spending caps and model allowlists, desktop compute sharing, peak/off-peak and Batch accounting.*
+*Evidence: dedicated sub-keys with 6-digit approval, per-key spending caps and model allowlists, peak/off-peak and Batch accounting.*
 
 ### Use AI on the road just like in the office
 
-HQ, branch offices, home, or on the road — enterprise site-to-site networking lets everyone reach the company network and AI services the same way. Traffic travels over the organization's own compliant links (licensed carrier leased lines or self-hosted encrypted gateways) over standard protocols, with no extra setup on client devices.
+HQ, branch offices, home, or on the road — enterprise site-to-site networking lets everyone reach the company network and AI services the same way. Traffic travels over the organization's own compliant links (licensed carrier leased lines or self-hosted encrypted gateways) over standard protocols.
 
-- Connect the same way in the office LAN, from home, or while traveling;
-- Multi-subnet isolation and new-device admission approval keep guests and work devices in separate lanes.
+- Connect the same way in the office LAN, from home, or while traveling.
 
-*Evidence: standard multi-protocol access, WireGuard / IPsec integration, multi-subnet isolation, and new-device admission approval.*
+*Evidence: recognizes and works with remote-networking plugins already installed on the router, such as WireGuard, Tailscale, ZeroTier and EasyTier; the links themselves are provided by the organization.*
 
 ## More than saving — build the feature you want
 
-No waiting on the next official release, no gambling on unknown plugins. On the open plugin spec, **let AI build the feature you need**: it runs isolated from the main system, updates without reflashing the system, and uninstalls cleanly without leftovers. The App Market and Cairn AI Assistant come built in as small add-ons that you can also disable anytime to keep the core clean.
+No waiting on the next official release, no gambling on unknown plugins. On the open plugin spec, **let AI build the feature you need**: it runs isolated from the main system, updates without reflashing the system, and uninstalls cleanly without leftovers. The App Market and the router's built-in AI service plugin come preinstalled, and you can also disable them anytime to keep the core clean.
 
 ## 12 details that let you relax
 
@@ -111,7 +109,7 @@ No waiting on the next official release, no gambling on unknown plugins. On the 
 ## Who it's for
 
 - Developers using Claude Code, Cursor and similar tools with their own API keys who keep running out of quota;
-- Teams and families sharing AI accounts who want to see who spent what and set a cap for each;
+- Teams and families using AI together who want to see who spent what and set a cap for each;
 - Homes and offices tired of plugin conflicts and random outages;
 - Anyone who wants AI to handle configuration while still seeing and undoing every step.
 
@@ -119,7 +117,7 @@ No waiting on the next official release, no gambling on unknown plugins. On the 
 
 1. Plug your modem or broadband cable into WAN and your computer into LAN (wireless models can also connect to the default Wi-Fi).
 2. Open the management address in a browser, set the admin password and connect to the internet.
-3. Check the 100-point AI Smart Guard dashboard on the home page, or simply tell the Cairn AI Assistant what you need.
+3. Check the 100-point AI Smart Guard dashboard on the home page, or simply tell AI what you need in plain language in the admin page.
 
 Full steps: **[Quick Start (docs/QUICK_START.md)](docs/QUICK_START.md)**. Flashing from stock router firmware: **[Cudy TR3600 v1.0 Flashing Guide](docs/guides/cudy-tr3600-flash/README.md)**. Stuck: **[FAQ (docs/FAQ.md)](docs/FAQ.md)**.
 
