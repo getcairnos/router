@@ -1,6 +1,6 @@
 <div align="center">
 
-🌐 [简体中文](./README.md) | [繁體中文 (香港)](./README.zh-HK.md) | **English**
+[简体中文](./README.md) | [繁體中文 (香港)](./README.zh-HK.md) | **English**
 
 <br>
 
@@ -10,9 +10,7 @@
   <img alt="CairnOS" src="./assets/cairn-logo-horizontal-light.svg" height="52">
 </picture>
 
-# CairnOS — The Smart Routing OS & Gateway Firmware Built for AI
-
-**The routing system that shows AI the way. A waymarker at every fork. Every AI flow takes its own path.**
+# Cairn AI Router (CairnOS) — Let AI run your network, without the crashes or the bill shock
 
 [![Releases](https://img.shields.io/github/v/release/getcairnos/router?label=Release&color=2563eb)](https://github.com/getcairnos/router/releases)
 [![Issues](https://img.shields.io/github/issues/getcairnos/router?label=Issues&color=0ea5e9)](https://github.com/getcairnos/router/issues)
@@ -24,71 +22,67 @@
 
 ---
 
-> **The biggest fear of tinkering with a router is bringing down your entire office or home network.** Traditional router systems suffer from fragile cores and conflicting plugins—one bad install can crash the whole network. **CairnOS solves this from the architecture up:**
+> In one line: a router brave enough to let AI take the wheel, stable enough to survive anything you throw at it, and smart enough to keep your AI spend in check. Tell it what you need in plain language. If something goes wrong, take it back.
 
-## Four Core Pillars
+**The routing system that shows AI the way.** Self-evident routing. Independent paths for every device. A router's job is to pick the right path and keep the network steady — no noise, no drama. That idea is how we build the system, and where the name comes from.
 
-### 1. Microkernel Architecture: Rock-Solid Stability—Tinker Without Breaking the Network
-Built on the mature OpenWrt ecosystem, the **CairnOS Microkernel** cleanly isolates the core networking base from upper-layer extensions. With a lean, conflict-free core, configuration snapshots, and one-click undo recovery, your router stays rock-solid and online 24/7 no matter how much you customize it.
+---
 
-### 2. Open Interfaces & Native AI Guidance: Let AI Truly Operate Your Router
-On top of the microkernel, CairnOS exposes clean standard interfaces and **MCP capabilities** so AI can directly invoke router controls. Even the WebUI is built with **AI guidance and structured recognition**—describe what you want in plain language to safely diagnose and configure your network, with full white-box visibility, step-by-step verification, and one-click rollback.
+## Three moments you know too well
 
-### 3. One-Click AI Custom Plugins: Need a Feature? Have AI Build It
-Love customizing or need a specialized workflow? No need to wait for official updates or gamble on conflicting third-party packages. Built on CairnOS's open plugin specification, **have AI generate your own custom plugin in one click**—running isolated without touching the core OS, hot-updatable without reflashing firmware, and cleanly removable with zero leftovers.
+- Install one plugin and the whole house loses internet — the meeting drops, the kids' class freezes;
+- You just want one device on its own line, but the backend is a wall of parameters you'd rather not touch;
+- Your AI tools get more useful every month, until the bill arrives — and you can't tell where the money went.
 
-### 4. Multi-Mode AI Access, Compute Sharing, Long-Connection Protection & Full-Link Cost Control
+A traditional router bets on every plugin behaving. One bad actor takes down everything.
+Cairn changes the bet: errors can't reach the core, AI does the work for you, and your spending stays in view.
 
-- **Multi-Mode One-Click Access & Desktop Compute Sharing**
-  - Native dual OpenAI and Anthropic local AI endpoints unify leading cloud models and LAN self-hosted models (Ollama / LM Studio), with one-click setup for Claude Code, Cursor, Windsurf, and Cherry Studio—no more copying API keys across every machine;
-  - **Desktop Compute Sharing**: Pair with the Desktop Companion to turn idle LAN computers running local models or CLI engines into online router compute nodes (with multi-node failover and zero firewall ports opened on your desktop);
-  - **LAN & Remote Mesh Sharing + 6-Digit Pairing**: Issue isolated per-device or per-member sub-keys with quota caps and model allowlists, approved effortlessly via 6-digit self-service pairing codes.
-- **Long-Connection Protection: Uninterrupted Reasoning, Zero Double-Billing**
-  - Eliminates hard streaming cutoffs with 15-second event-boundary-safe SSE heartbeats and staged timeout protection so deep reasoning and long code generation run smoothly to completion;
-  - Built-in **single-flight deduplication, disconnect grace resumption, and short-window zero-cost replay** prevent double charges on transient disconnects, client retries, or accidental double-clicks.
-- **Full-Link AI Cost Saving & Anti-Overspend Guardrails**
-  - **Automatic Prompt Cache Optimization + Sticky Session Routing**: Automatically injects optimal cache breakpoints and anchors session context to maximize upstream cache hits and slash long-conversation token costs;
-  - **Multi-Dimensional Real-Time Accounting & Hard Budgets**: Tamper-free byte-level passthrough with multi-provider list-price accounting, peak/off-peak & Batch billing accuracy, in-flight reservation, and hard daily/monthly budget caps per global, device, scene, account, or provider;
-  - **Five Spend Anomaly & Cache Radars**: Automatically detects hourly spend spikes, Agent retry loops, abnormal long-thinking ratios, large-context cache misses, and write-only cache waste—alerting or circuit-breaking automatically at your threshold.
+## Three reasons to remember it
 
-## Core Gateway Capabilities
+### Steady · Tinker all you want, it won't crash
+The core network base is fully isolated from everything on top. A bad plugin can't take down the whole network; configuration snapshots and undo put things back in seconds. With 1:1 egress-IP anchoring and second-level drift circuit-breaking, it would rather drop the link than drift. Steady, 7×24.
 
-- **100-Point Health Dashboard & Decoupled Core Plugins**: Plug in and get instant clarity. Both the App Store and Cairn AI Assistant ship as decoupled default plugins—enabled at factory with firmware-free hot updates, and freely toggleable on demand. Menus adapt automatically to real hardware (wired-only routers hide Wi-Fi sections).
-- **Anti-Drift & Zero-Leak Perimeter**: Supports multi-link node import and transparent standard multi-protocol takeover, delivering **1-to-1 exit IP anchoring with sub-second circuit breaking on unexpected drift** (prefer clean cutoff over silent drift), **5-minute active witness checks with exportable zero-leak witness reports**, **bidirectional `MAC↔IP` anti-drift locks**, new-device admission approval, and multi-subnet isolation.
-- **Cloud Routing Intelligence & White-Box Receipts**: Continuously synced optimal routing intelligence; every AI write operation returns a structured change receipt with one-click spotlight verification ("Jump to Setting") and instant undo via snapshot restore.
+*Evidence: microkernel architecture on OpenWrt, two-way `MAC ↔ IP` anti-drift lock, 5-minute active attestation patrol with zero-leak reports, new-device approval and multi-segment isolation; hardware-aware menus (wired-only models automatically hide Wi-Fi sections).*
 
-## The Story Behind `Cairn`
+### Smart · Plain language is enough
+Open standard interfaces and MCP, with a web UI built for AI structured recognition. You don't need to know network parameters — say what you need and AI investigates and configures. Every step is a transparent white box you can open and verify, and undo a change when you want.
 
-- **Waymarker at the Fork**: A *cairn* is a stack of stones hikers build at mountain forks to guide travelers safely onto the right trail—silent, steady, and dependable.
-- **Built Around AI**: **`AI`** sits naturally at the heart of the word **`C·AI·R·N`**—**C**onnected **AI** **R**outing **N**etwork.
+*Evidence: every AI write returns a structured change receipt, with spotlight jump-to-verify on the exact setting and snapshot restore — fully inspectable and reversible.*
 
-## Ecosystem Repositories
+### Thrifty · Use AI without wincing at the bill
+Idle computers on your LAN become online compute nodes. Cache hits get optimized automatically so long conversations cost less. Real-time multi-dimensional accounting meets hard budget caps, with alerts or breakers on abnormal spend. Long reasoning doesn't get cut off, and a retry doesn't cost you twice.
 
-| Repository | Role | Description |
-| --- | --- | --- |
-| [`getcairnos/router`](https://github.com/getcairnos/router/blob/main/README.en.md) | **OS & Firmware** | This repository: CairnOS AI Router firmware releases, documentation, FAQ, and issue tracker |
-| [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) | **Official App Registry** | Official pure-white plugin registry (`registry.json`), open plugin schema, and on-demand extensions |
-| [`getcairnos/desktop`](https://github.com/getcairnos/desktop) | **Desktop Companion** | Desktop companion tool for LAN router discovery and quick status management |
-| [`getcairnos/extension`](https://github.com/getcairnos/extension) | **Browser Extension** | Lightweight browser companion for instant router status overview and admin shortcuts |
+*Evidence: native OpenAI and Anthropic dual-protocol local endpoints, unified cloud and self-hosted models (Ollama / LM Studio), Claude Code / Cursor / Windsurf / Cherry Studio support with 6-digit sub-key pairing; 15-second SSE event-boundary heartbeat, single-flight dedupe, graceful reconnect with short-window zero-cost replay; automatic Prompt cache optimization and sticky session routing; peak/off-peak and Batch accounting, five-signal spend radar.*
 
-## Quick Start
+## More than saving — build the feature you want
 
-1. **Connect Hardware**: Connect your ISP modem/uplink to the router **WAN** port and connect your computer to any **LAN** port via Ethernet (wireless-capable models also broadcast default Wi-Fi SSIDs `OpenWrt` and `OpenWrt-5G` with default `psk2` password `12345678`).
-2. **Open Admin WebUI**: Navigate to the router's default gateway address in your browser to set an admin password and complete initial internet setup.
-3. **Start Managing**: Check the "100-Point AI Guardian" dashboard, pin dedicated device channels, or ask the Cairn AI Assistant in plain language.
+No waiting on the next release, no gamble on mystery plugins. On the open plugin spec, **let AI build the feature you need**: it runs isolated from the core, hot-updates without a firmware flash, and uninstalls cleanly. The App Market and Cairn AI Assistant ship as decoupled default plugins, on by default and easy to switch off.
 
-For detailed instructions and wired-only vs. wireless hardware notes, see **[QUICK_START.md](docs/QUICK_START.md)**.
+## Where the name comes from
 
-## Firmware Downloads & Releases
+- **Cairn / CairnOS** is the stack of stones hikers leave at a fork in the trail to mark the way — the waymarker standing on the path. `C·AI·R·N` expands to **Connected AI Routing Network**, with AI sitting naturally in the middle of the word.
+- Its Chinese counterpart comes from the *Records of the Grand Historian*: "Peach and plum trees don't speak, yet a path forms beneath them." A path is what a router chooses — get the route right, hold the line steady, and people find their way.
 
-All stable and preview router firmware images, SHA-256 checksums, and release notes are published on GitHub Releases:
+## Who it's for
 
-- **Releases**: [`https://github.com/getcairnos/router/releases`](https://github.com/getcairnos/router/releases)
+- Homes and offices tired of plugin conflicts and surprise outages;
+- People who want AI to really manage configuration, with every step visible and reversible;
+- Developers and small teams running many AI tools who care about token cost and budgets.
 
-## Support & Feedback
+## Start in three steps
 
-1. Check the **[FAQ (docs/FAQ.md)](docs/FAQ.md)** for common network setup, hardware visibility, plugin, and snapshot recovery answers.
-2. To report a bug or request hardware support, copy the automatically sanitized diagnostic snippet from the WebUI **Help & Support** page and open a ticket in **[GitHub Issues](https://github.com/getcairnos/router/issues)**.
+1. Plug the modem or ISP line into WAN, your computer into LAN (Wi-Fi models also expose default SSIDs `OpenWrt` / `OpenWrt-5G`, password `12345678`).
+2. Open the management address in a browser, set the admin password and connectivity.
+3. Check the 100-point AI health dashboard, or just tell the Cairn AI Assistant what you need.
+
+Full steps: **[Quick Start (docs/QUICK_START.md)](docs/QUICK_START.md)**. Stuck: **[FAQ (docs/FAQ.md)](docs/FAQ.md)**.
+
+## Downloads, Feedback & Ecosystem
+
+- **Firmware Releases**: [`https://github.com/getcairnos/router/releases`](https://github.com/getcairnos/router/releases)
+- **Official App Registry**: [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) (`registry.json`: [`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json))
+- **Companions**: Desktop Companion [`getcairnos/desktop`](https://github.com/getcairnos/desktop) · Browser Extension [`getcairnos/extension`](https://github.com/getcairnos/extension)
+- **Feedback**: Copy the sanitized diagnostic snippet from the WebUI **Help & Support** page and submit via **[GitHub Issues](https://github.com/getcairnos/router/issues)**.
 
 ## Open Source Compliance & Attribution
 
