@@ -98,6 +98,9 @@ Full steps: **[Quick Start (docs/QUICK_START.md)](docs/QUICK_START.md)**. Stuck:
 - **Firmware Releases**: [`https://github.com/getcairnos/router/releases`](https://github.com/getcairnos/router/releases)
 - **Official App Registry**: [`getcairnos/apps`](https://github.com/getcairnos/apps/blob/main/README.en.md) (`registry.json`: [`registry.json`](https://github.com/getcairnos/apps/blob/main/registry.json))
 - **Companions**: Desktop Companion and Browser Extension (planned)
+- **Telegram announcements**: [@getcairnos](https://t.me/getcairnos) for releases, changelogs and new-device news
+- **Telegram community**: [@getcairnos_chat](https://t.me/getcairnos_chat) for Q&A and tips from other users
+- **Telegram assistant**: [@cairnos_bot](https://t.me/cairnos_bot) for demos, supported devices and trial requests
 - **Feedback**: Copy the sanitized diagnostic snippet from the WebUI **Help & Support** page and submit via **[GitHub Issues](https://github.com/getcairnos/router/issues)**.
 
 ## Open Source Compliance & Attribution
