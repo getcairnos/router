@@ -47,7 +47,7 @@ An ordinary router just forwards packets; it never asks whether a request is wor
 - **Cap before you spend**: set daily and monthly limits globally or per device, scenario, member or provider; each request is estimated before it goes out, and when it is projected to go over you can get an alert or set it to block right away; sudden spend spikes over 5 minutes or an hour and repeated retries raise an alert or can be set to pause automatically; requests never quietly switch to a pricier model, and an empty balance won't keep retrying in vain.
 - **See clearly where it goes**: every call is logged under its device, dedicated credential and model; a five-signal spend radar flags where money leaks: spend spikes, duplicate requests, unusual reasoning share, large prompts missing the cache, and caches written but never read.
 
-*Evidence: native OpenAI and Anthropic dual-protocol local endpoints, unified cloud and local models (Ollama, vLLM and more), copy-ready setup for Claude Code and Cursor plus any OpenAI-compatible client, with 6-digit sub-key pairing; single-flight dedupe, 10-second zero-cost replay, 20-second reconnect grace; automatic Prompt cache breakpoints and sticky session routing; daily and monthly budget alerts and hard caps, spend breakers and a price guard; peak/off-peak and Batch accounting.*
+*Evidence: native OpenAI and Anthropic dual-protocol local endpoints, unified cloud and local models (Ollama, vLLM and more), copy-ready setup for Claude Code and Cursor plus any OpenAI-compatible client, with 6-digit sub-key pairing; single-flight dedupe, 10-second zero-cost replay, 20-second reconnect grace; automatic Prompt cache breakpoints and sticky session routing; daily and monthly budget alerts and hard caps, spend breakers and a price guard; peak/off-peak accounting.*
 
 ### Steady · Network hiccups, crashed plugins, bad settings — stay online
 
@@ -71,7 +71,7 @@ When a team shares AI, some people run dry while others leave quota unused. Cair
 - Self-service 6-digit pairing hands each new member a dedicated credential (sub-key) — no sharing account passwords;
 - Each dedicated credential has its own spending cap and model allowlist.
 
-*Evidence: dedicated sub-keys with 6-digit approval, per-key spending caps and model allowlists, peak/off-peak and Batch accounting.*
+*Evidence: dedicated sub-keys with 6-digit approval, per-key spending caps and model allowlists, peak/off-peak accounting.*
 
 ### Use AI on the road just like in the office
 
