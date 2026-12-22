@@ -1,19 +1,19 @@
 {
   "channel": "stable",
   "edition": "default",
-  "expires_at": "2027-03-22T14:41:42Z",
+  "expires_at": "2027-03-22T15:00:46Z",
   "min_from": "0.7.0",
   "notes": "CairnOS v1.0.0 official release: stable global AI network foundation, default COS/GitHub OTA feed, and aligned client baselines (Browser Assistant v4.5.0, Desktop Helper v1.9.13).",
   "packages": {
     "amd64": {
       "file": "cairn_1.0.0_x86_64.run",
-      "sha256": "b6335a5dd676d87e9faf83d529ff974ea4f6c33a7efd716779b2c4c22963230a",
-      "size": 53569435
+      "sha256": "55d2091a56d2957be4d259a2df35654a16139de127125030ab8531ecd45e6919",
+      "size": 17165938
     },
     "arm64": {
       "file": "cairn_1.0.0_aarch64.run",
-      "sha256": "5cce720391ba3823e42bb463cbbd82aa932b329bd9ef4cfca145d5c98c7fce36",
-      "size": 50585244
+      "sha256": "8b7540a4be249be6cbcdaa2cb2bbc58b7b8618f2aadf60aee988da01ca64a202",
+      "size": 16198652
     }
   },
   "released_at": "2026-12-22",
