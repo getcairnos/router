@@ -1,21 +1,21 @@
 {
   "channel": "stable",
   "edition": "default",
-  "expires_at": "2027-03-23T15:13:34Z",
+  "expires_at": "2027-03-23T23:24:27Z",
   "min_from": "0.7.0",
-  "notes": "Cairn v1.0.9 release (stable)",
+  "notes": "Cairn v1.0.10 release (stable)",
   "packages": {
     "amd64": {
-      "file": "cairn_1.0.9_x86_64.run",
-      "sha256": "43019829978794db285c70955721610d5fbef2bf9db001cb3963f34bab5ba43f",
-      "size": 17200999
+      "file": "cairn_1.0.10_x86_64.run",
+      "sha256": "c931391f2a4849cc608ab4e68b9657b82da5bff437099cd2e0b87e98d50e6942",
+      "size": 17219299
     },
     "arm64": {
-      "file": "cairn_1.0.9_aarch64.run",
-      "sha256": "647fcd92a3f18e4586e1de71cb3dbf7378c319b7c7811c26dd4ba0fd4a8a1b1f",
-      "size": 16244085
+      "file": "cairn_1.0.10_aarch64.run",
+      "sha256": "2ef23c2af4c7a5fd193d931e00c6e28c74c0ee24e781dd838a136d24798bf018",
+      "size": 16256822
     }
   },
   "released_at": "2026-12-23",
-  "version": "1.0.9"
+  "version": "1.0.10"
 }
