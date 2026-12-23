@@ -1,21 +1,21 @@
 {
   "channel": "stable",
   "edition": "default",
-  "expires_at": "2027-03-23T05:03:48Z",
+  "expires_at": "2027-03-23T07:22:20Z",
   "min_from": "0.7.0",
-  "notes": "CairnOS v1.0.2: Clean Core router WebUI slimming — remove third-party LLM chat drawer and API-key setup friction while preserving 100% deterministic patrol, white-box snapshot rollback, and standard MCP server.",
+  "notes": "CairnOS v1.0.3: fix WebUI snapshot restore dropping event bindings and lazy slot dropdowns on Devices tab, and rebalance device name column width.",
   "packages": {
     "amd64": {
-      "file": "cairn_1.0.2_x86_64.run",
-      "sha256": "77771ae20058707c1b93214607bb747bfce284e5b2d49f0da37ec675d273aa2e",
-      "size": 17348851
+      "file": "cairn_1.0.3_x86_64.run",
+      "sha256": "4c1b5b493e68161a5483324df08a519170b704daed4ea5cb4cd1c2b4d5f60548",
+      "size": 54154452
     },
     "arm64": {
-      "file": "cairn_1.0.2_aarch64.run",
-      "sha256": "27ae126a2728c9064f830869289ac37595c4991dbad2db1162e107fefa496dd4",
-      "size": 16379904
+      "file": "cairn_1.0.3_aarch64.run",
+      "sha256": "9a01a4bc2e830a21537acb07d601bd29ddc9e44359ce2c9dbd61db750e9a2a54",
+      "size": 51245666
     }
   },
   "released_at": "2026-12-23",
-  "version": "1.0.2"
+  "version": "1.0.3"
 }
