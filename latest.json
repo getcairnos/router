@@ -1,21 +1,21 @@
 {
   "channel": "stable",
   "edition": "default",
-  "expires_at": "2027-03-22T15:00:46Z",
+  "expires_at": "2027-03-23T04:07:39Z",
   "min_from": "0.7.0",
-  "notes": "CairnOS v1.0.0 official release: stable global AI network foundation, default COS/GitHub OTA feed, and aligned client baselines (Browser Assistant v4.5.0, Desktop Helper v1.9.13).",
+  "notes": "CairnOS v1.0.1: first-boot default Wi-Fi init in .run installer, pairing notification reconcile \u0026 SSE sync, admin login same-LAN desktop auto-pre-auth, login beginner hint, and CairnOS official support portal with WeChat QR.",
   "packages": {
     "amd64": {
-      "file": "cairn_1.0.0_x86_64.run",
-      "sha256": "55d2091a56d2957be4d259a2df35654a16139de127125030ab8531ecd45e6919",
-      "size": 17165938
+      "file": "cairn_1.0.1_x86_64.run",
+      "sha256": "1b31bcd7c2d0984278941b949a7cffb3bcb7d8f02316589e005820fe1a548898",
+      "size": 17412096
     },
     "arm64": {
-      "file": "cairn_1.0.0_aarch64.run",
-      "sha256": "8b7540a4be249be6cbcdaa2cb2bbc58b7b8618f2aadf60aee988da01ca64a202",
-      "size": 16198652
+      "file": "cairn_1.0.1_aarch64.run",
+      "sha256": "1f2e902aed29c6e47be8c12f7cfdc285c3c5e2d83371899fbae8d3a041e03324",
+      "size": 16441049
     }
   },
-  "released_at": "2026-12-22",
-  "version": "1.0.0"
+  "released_at": "2026-12-23",
+  "version": "1.0.1"
 }
