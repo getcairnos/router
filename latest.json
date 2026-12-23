@@ -1,21 +1,21 @@
 {
   "channel": "stable",
   "edition": "default",
-  "expires_at": "2027-03-23T09:11:55Z",
+  "expires_at": "2027-03-23T12:22:22Z",
   "min_from": "0.7.0",
-  "notes": "CairnOS v1.0.5: align IPv6 Fail-Closed alert self-healing, quiet benign cascaded Fake-IP DNS topbar warning, and add login page fast download link for AI Desktop Helper.",
+  "notes": "CairnOS v1.0.6: fix Day-0 TR3600 /tmp out-of-space install failure by removing garble -literals 4x binary bloat, streaming .run extraction without /tmp copy amplification, and adding hard artifact size guards.",
   "packages": {
     "amd64": {
-      "file": "cairn_1.0.5_x86_64.run",
-      "sha256": "dbf066e9be95a2f4804934eb87ce2ae9f9f6ca8162624b1e30a0a7dfc5584b65",
-      "size": 54003691
+      "file": "cairn_1.0.6_x86_64.run",
+      "sha256": "424b7c6339e0d3b4f61ac105ee3c44baffc9b30f6df8762558073f7116e17819",
+      "size": 17194395
     },
     "arm64": {
-      "file": "cairn_1.0.5_aarch64.run",
-      "sha256": "32a9b9c2ebc1345522eda0cdccbae5ed362e7d0dcdc926e00d49c248db481474",
-      "size": 51045142
+      "file": "cairn_1.0.6_aarch64.run",
+      "sha256": "7ed3f2c63bb2c3c6021151a6f4934be5bef33c2df7194ca6098e563fbe47876a",
+      "size": 16241503
     }
   },
   "released_at": "2026-12-23",
-  "version": "1.0.5"
+  "version": "1.0.6"
 }
