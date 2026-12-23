@@ -1,21 +1,21 @@
 {
   "channel": "stable",
   "edition": "default",
-  "expires_at": "2027-03-23T04:07:39Z",
+  "expires_at": "2027-03-23T05:03:48Z",
   "min_from": "0.7.0",
-  "notes": "CairnOS v1.0.1: first-boot default Wi-Fi init in .run installer, pairing notification reconcile \u0026 SSE sync, admin login same-LAN desktop auto-pre-auth, login beginner hint, and CairnOS official support portal with WeChat QR.",
+  "notes": "CairnOS v1.0.2: Clean Core router WebUI slimming — remove third-party LLM chat drawer and API-key setup friction while preserving 100% deterministic patrol, white-box snapshot rollback, and standard MCP server.",
   "packages": {
     "amd64": {
-      "file": "cairn_1.0.1_x86_64.run",
-      "sha256": "1b31bcd7c2d0984278941b949a7cffb3bcb7d8f02316589e005820fe1a548898",
-      "size": 17412096
+      "file": "cairn_1.0.2_x86_64.run",
+      "sha256": "77771ae20058707c1b93214607bb747bfce284e5b2d49f0da37ec675d273aa2e",
+      "size": 17348851
     },
     "arm64": {
-      "file": "cairn_1.0.1_aarch64.run",
-      "sha256": "1f2e902aed29c6e47be8c12f7cfdc285c3c5e2d83371899fbae8d3a041e03324",
-      "size": 16441049
+      "file": "cairn_1.0.2_aarch64.run",
+      "sha256": "27ae126a2728c9064f830869289ac37595c4991dbad2db1162e107fefa496dd4",
+      "size": 16379904
     }
   },
   "released_at": "2026-12-23",
-  "version": "1.0.1"
+  "version": "1.0.2"
 }
