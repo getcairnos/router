@@ -1,21 +1,21 @@
 {
   "channel": "stable",
   "edition": "default",
-  "expires_at": "2027-03-23T07:22:20Z",
+  "expires_at": "2027-03-23T08:37:48Z",
   "min_from": "0.7.0",
-  "notes": "CairnOS v1.0.3: fix WebUI snapshot restore dropping event bindings and lazy slot dropdowns on Devices tab, and rebalance device name column width.",
+  "notes": "CairnOS v1.0.4: deduplicate pending pairing requests per client, reuse request_id for polling compatibility, and clear residual duplicates on approval.",
   "packages": {
     "amd64": {
-      "file": "cairn_1.0.3_x86_64.run",
-      "sha256": "4c1b5b493e68161a5483324df08a519170b704daed4ea5cb4cd1c2b4d5f60548",
-      "size": 54154452
+      "file": "cairn_1.0.4_x86_64.run",
+      "sha256": "97df57239880acb6c7088241e399ce468c57d9e79bfbc54444a806d1e678ce46",
+      "size": 53841296
     },
     "arm64": {
-      "file": "cairn_1.0.3_aarch64.run",
-      "sha256": "9a01a4bc2e830a21537acb07d601bd29ddc9e44359ce2c9dbd61db750e9a2a54",
-      "size": 51245666
+      "file": "cairn_1.0.4_aarch64.run",
+      "sha256": "b1c43e6a41d84d377e8b7638c185d9dfa9e810dfb21f5e06fcacd8480ef03209",
+      "size": 51286263
     }
   },
   "released_at": "2026-12-23",
-  "version": "1.0.3"
+  "version": "1.0.4"
 }
