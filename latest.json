@@ -1,21 +1,21 @@
 {
   "channel": "stable",
   "edition": "default",
-  "expires_at": "2027-03-23T08:37:48Z",
+  "expires_at": "2027-03-23T09:11:55Z",
   "min_from": "0.7.0",
-  "notes": "CairnOS v1.0.4: deduplicate pending pairing requests per client, reuse request_id for polling compatibility, and clear residual duplicates on approval.",
+  "notes": "CairnOS v1.0.5: align IPv6 Fail-Closed alert self-healing, quiet benign cascaded Fake-IP DNS topbar warning, and add login page fast download link for AI Desktop Helper.",
   "packages": {
     "amd64": {
-      "file": "cairn_1.0.4_x86_64.run",
-      "sha256": "97df57239880acb6c7088241e399ce468c57d9e79bfbc54444a806d1e678ce46",
-      "size": 53841296
+      "file": "cairn_1.0.5_x86_64.run",
+      "sha256": "dbf066e9be95a2f4804934eb87ce2ae9f9f6ca8162624b1e30a0a7dfc5584b65",
+      "size": 54003691
     },
     "arm64": {
-      "file": "cairn_1.0.4_aarch64.run",
-      "sha256": "b1c43e6a41d84d377e8b7638c185d9dfa9e810dfb21f5e06fcacd8480ef03209",
-      "size": 51286263
+      "file": "cairn_1.0.5_aarch64.run",
+      "sha256": "32a9b9c2ebc1345522eda0cdccbae5ed362e7d0dcdc926e00d49c248db481474",
+      "size": 51045142
     }
   },
   "released_at": "2026-12-23",
-  "version": "1.0.4"
+  "version": "1.0.5"
 }
