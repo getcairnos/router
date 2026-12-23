@@ -1,21 +1,21 @@
 {
   "channel": "stable",
   "edition": "default",
-  "expires_at": "2027-03-23T12:22:22Z",
+  "expires_at": "2027-03-23T13:28:01Z",
   "min_from": "0.7.0",
-  "notes": "CairnOS v1.0.6: fix Day-0 TR3600 /tmp out-of-space install failure by removing garble -literals 4x binary bloat, streaming .run extraction without /tmp copy amplification, and adding hard artifact size guards.",
+  "notes": "Cairn v1.0.7 release (stable)",
   "packages": {
     "amd64": {
-      "file": "cairn_1.0.6_x86_64.run",
-      "sha256": "424b7c6339e0d3b4f61ac105ee3c44baffc9b30f6df8762558073f7116e17819",
-      "size": 17194395
+      "file": "cairn_1.0.7_x86_64.run",
+      "sha256": "e81327b5d0de808326b16bdb4e39edcf48adef822e91ddfd6144a1bf8e2ae3f9",
+      "size": 17197495
     },
     "arm64": {
-      "file": "cairn_1.0.6_aarch64.run",
-      "sha256": "7ed3f2c63bb2c3c6021151a6f4934be5bef33c2df7194ca6098e563fbe47876a",
-      "size": 16241503
+      "file": "cairn_1.0.7_aarch64.run",
+      "sha256": "1a9a06624228243c10612ce44aec7f6d6d331cea8d08541df606665524d03c9b",
+      "size": 16242280
     }
   },
   "released_at": "2026-12-23",
-  "version": "1.0.6"
+  "version": "1.0.7"
 }
